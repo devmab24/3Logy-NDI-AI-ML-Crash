@@ -1,0 +1,4 @@
+[submodule "projects/jakusko"]
+	path = projects/jakusko
+	url = https://github.com/devmab24/jakusko.git
+	branch = main

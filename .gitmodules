@@ -2,3 +2,7 @@
 	path = projects/jakusko
 	url = https://github.com/devmab24/jakusko.git
 	branch = main
+[submodule "projects/abdulhafeez"]
+	path = projects/abdulhafeez
+	url = https://github.com/devmab24/abdulhafeez.git
+	branch = main
